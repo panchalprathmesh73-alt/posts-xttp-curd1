@@ -67,7 +67,7 @@ function onEdit(ele) {
             subitbtnpost.classList.add('d-none');
             updatebtnpost.classList.remove('d-none');
 
-            snackBar("Ready to Edit!", "info");
+            
 
         } else {
 
